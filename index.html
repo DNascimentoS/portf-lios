@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Daniel Nascimento - Produtor Audiovisual</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;700&display=swap');
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #000;
+            color: #fff;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)), url('https://images.unsplash.com/photo-1511765224389-37f0e77cf0eb?auto=format&fit=crop&w=1950&q=80') center/cover no-repeat;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+        header h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: #0A1A3F;
+            letter-spacing: 2px;
+        }
+        header p {
+            font-size: 1.2rem;
+            color: #ccc;
+            margin-top: 10px;
+            max-width: 600px;
+        }
+        section {
+            padding: 80px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+        h2 {
+            text-align: center;
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: #0A1A3F;
+            margin-bottom: 50px;
+        }
+        .portfolio {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+        .portfolio-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+            background-color: #111;
+            box-shadow: 0 4px 12px rgba(10,26,63,0.5);
+            transition: transform 0.3s ease;
+        }
+        .portfolio-item:hover {
+            transform: scale(1.03);
+        }
+        .portfolio-item img, .portfolio-item video {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 8px 8px 0 0;
+        }
+        .portfolio-caption {
+            padding: 15px;
+            color: #ccc;
+            font-size: 1rem;
+            background-color: #0A1A3F;
+            border-radius: 0 0 8px 8px;
+            text-align: center;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+        }
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+        .service {
+            background-color: #0A0A0A;
+            padding: 30px;
+            border-radius: 8px;
+            flex: 1 1 300px;
+            text-align: center;
+            border: 1px solid #0A1A3F;
+            transition: background 0.3s ease;
+        }
+        .service:hover {
+            background-color: #0A1A3F;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            max-width: 500px;
+            margin: auto;
+        }
+        input, textarea {
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            background-color: #111;
+            color: #fff;
+        }
+        button {
+            background-color: #0A1A3F;
+            color: #fff;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            letter-spacing: 1px;
+            transition: background 0.3s ease;
+        }
+        button:hover {
+            background-color: #132b63;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+            color: #777;
+            border-top: 1px solid #111;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        a {
+            color: #0A1A3F;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Daniel Nascimento</h1>
+    <p>Produtor Audiovisual & Filmmaker — Visual Minimalista e Futurista</p>
+</header>
+
+<section id="sobre">
+    <h2>Sobre Mim</h2>
+    <p>Sou um storyteller visual com paixão por transformar ideias em experiências cinematográficas. Trabalho com captação, edição, color grading e produção criativa, sempre buscando o equilíbrio entre estética e narrativa.</p>
+</section>
+
+<section id="portfolio">
+    <h2>Portfólio</h2>
+    <div class="portfolio">
+        <!-- Foto exemplo -->
+        <div class="portfolio-item">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80" alt="Projeto Foto 1" />
+            <div class="portfolio-caption">Projeto Foto 1</div>
+        </div>
+        <!-- Vídeo exemplo - embed com autoplay, muted e loop -->
+        <div class="portfolio-item">
+            <video autoplay muted loop playsinline>
+                <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.webm" type="video/webm" />
+                Seu navegador não suporta vídeo.
+            </video>
+            <div class="portfolio-caption">Projeto Vídeo 1</div>
+        </div>
+        <!-- Outra foto -->
+        <div class="portfolio-item">
+            <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=800&q=80" alt="Projeto Foto 2" />
+            <div class="portfolio-caption">Projeto Foto 2</div>
+        </div>
+        <!-- Outro vídeo -->
+        <div class="portfolio-item">
+            <video autoplay muted loop playsinline>
+                <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/bee.webm" type="video/webm" />
+                Seu navegador não suporta vídeo.
+            </video>
+            <div class="portfolio-caption">Projeto Vídeo 2</div>
+        </div>
+    </div>
+</section>
+
+<section id="servicos">
+    <h2>Serviços</h2>
+    <div class="services">
+        <div class="service"><h3>Captação</h3><p>Filmagem profissional para eventos, comerciais e redes sociais.</p></div>
+        <div class="service"><h3>Edição & Color Grading</h3><p>Refino estético com cortes precisos e cores cinematográficas.</p></div>
+        <div class="service"><h3>Produção Criativa</h3><p>Conteúdo planejado para impactar e engajar seu público.</p></div>
+    </div>
+</section>
+
+<section id="contato">
+    <h2>Contato</h2>
+    <form>
+        <input type="text" placeholder="Nome" required />
+        <input type="email" placeholder="E-mail" required />
+        <textarea rows="5" placeholder="Mensagem" required></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+    <p style="text-align:center; margin-top:20px;">Ou fale direto no <a href="https://wa.me/seunumerowhatsapp">WhatsApp</a></p>
+</section>
+
+<footer>
+    &copy; 2025 Daniel Nascimento — Todos os direitos reservados.
+</footer>
+
+</body>
+</html>
